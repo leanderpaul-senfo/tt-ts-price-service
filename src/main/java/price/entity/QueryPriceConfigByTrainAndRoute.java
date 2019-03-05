@@ -1,4 +1,4 @@
-package price.domain;
+package price.entity;
 
 public class QueryPriceConfigByTrainAndRoute {
 

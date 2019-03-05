@@ -1,4 +1,4 @@
-package price.domain;
+package price.entity;
 
 import org.springframework.data.annotation.Id;
 import javax.validation.Valid;

@@ -1,18 +1,20 @@
-package price.domain;
+package price.entity;
 
-public class ReturnSinglePriceConfigResult {
+import java.util.ArrayList;
+
+public class ReturnManyPriceConfigResult {
 
     private boolean status;
 
     private String message;
 
-    private PriceConfig priceConfig;
+    private ArrayList<PriceConfig> priceConfig;
 
-    public ReturnSinglePriceConfigResult() {
-        //Empty Constructor
+    public ReturnManyPriceConfigResult() {
+        //Default Constructor
     }
 
-    public ReturnSinglePriceConfigResult(boolean status, String message, PriceConfig priceConfig) {
+    public ReturnManyPriceConfigResult(boolean status, String message, ArrayList<PriceConfig> priceConfig) {
         this.status = status;
         this.message = message;
         this.priceConfig = priceConfig;
@@ -34,11 +36,11 @@ public class ReturnSinglePriceConfigResult {
         this.message = message;
     }
 
-    public PriceConfig getPriceConfig() {
+    public ArrayList<PriceConfig> getPriceConfig() {
         return priceConfig;
     }
 
-    public void setPriceConfig(PriceConfig priceConfig) {
+    public void setPriceConfig(ArrayList<PriceConfig> priceConfig) {
         this.priceConfig = priceConfig;
     }
 }

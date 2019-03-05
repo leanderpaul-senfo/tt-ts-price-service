@@ -1,14 +1,8 @@
-package price.domain;
+package price.entity;
 
-import org.springframework.data.annotation.Id;
-import org.springframework.data.mongodb.core.mapping.Document;
-import java.util.UUID;
+public class CreateAndModifyPriceConfig {
 
-@Document(collection="price_config")
-public class PriceConfig {
-
-    @Id
-    private UUID id;
+    private String id;
 
     private String trainType;
 
@@ -18,15 +12,23 @@ public class PriceConfig {
 
     private double firstClassPriceRate;
 
-    public PriceConfig() {
+    public CreateAndModifyPriceConfig() {
         //Empty Constructor
     }
 
-    public UUID getId() {
+    public CreateAndModifyPriceConfig(String id, String trainType, String routeId, double basicPriceRate, double firstClassPriceRate) {
+        this.id = id;
+        this.trainType = trainType;
+        this.routeId = routeId;
+        this.basicPriceRate = basicPriceRate;
+        this.firstClassPriceRate = firstClassPriceRate;
+    }
+
+    public String getId() {
         return id;
     }
 
-    public void setId(UUID id) {
+    public void setId(String id) {
         this.id = id;
     }
 
